@@ -1,1 +1,1 @@
-# three-card-poker
+Three Card Poker in Java (JavaFX).
